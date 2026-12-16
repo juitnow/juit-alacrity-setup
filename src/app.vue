@@ -81,6 +81,7 @@
           <!-- extras -->
           <chars-special v-if="selected.extra === 'chars-special'" />
           <device-name v-if="selected.extra === 'device-name'" />
+          <set-clock v-if="selected.extra === 'set-clock'" />
           <strip-characters v-if="selected.extra === 'strip-characters'" />
           <testing v-if="selected.extra === 'testing'" />
           <unknowns v-if="selected.extra === 'unknowns'" />
@@ -136,6 +137,7 @@ import Barcode from './barcode.vue'
 import Bluetooth from './bluetooth.vue'
 import CharsSpecial from './extras/chars-special.vue'
 import DeviceName from './extras/device-name.vue'
+import SetClock from './extras/set-clock.vue'
 import StripCharacters from './extras/strip-characters.vue'
 import Testing from './extras/testing.vue'
 import Unknowns from './extras/unknowns.vue'
